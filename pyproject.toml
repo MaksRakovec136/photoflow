@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "photoflow-cli"
+version = "0.1.1"
+description = "Local-first photo inventory and web-ready JPEG export for photographers"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{name = "Maks Rakovec"}]
+keywords = ["photography", "exif", "image-export", "cli"]
+dependencies = ["Pillow>=10,<13"]
+
+[project.urls]
+Repository = "https://github.com/MaksRakovec136/photoflow"
+Issues = "https://github.com/MaksRakovec136/photoflow/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "ruff>=0.9,<1"]
+
+[project.scripts]
+photoflow = "photoflow.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 130

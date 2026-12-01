@@ -1,0 +1,30 @@
+name: Bug report
+description: Report reproducible problems using PhotoFlow
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Explain what you ran using non-private sample images.
+      placeholder: "1. Run photoflow export ...\n2. Observe ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. actual result
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: OS / Python / Pillow versions
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy confirmation
+      options:
+        - label: I removed personal details, client photos, and secrets from this report.
+          required: true
